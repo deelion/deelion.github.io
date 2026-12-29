@@ -1,6 +1,6 @@
 body {
   background-color: #dac2a6;
-  padding: 18vh 0 0 0;
+  padding: 12vh 0 0 0;
   width: auto;
 }
 
@@ -214,4 +214,8 @@ a {
   padding: 0 6px;
   margin-left: 3px;
   border-radius: 5px;
+}
+
+.footer {
+  min-height: 100px;
 }
